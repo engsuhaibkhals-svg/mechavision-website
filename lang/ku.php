@@ -45,6 +45,7 @@ return [
     'nav_courses' => 'کۆرسەکان',
     'nav_resources' => 'سەرچاوەکان',
     'nav_pricing' => 'نرخەکان',
+    'nav_modules' => 'پلاتفۆرم',
     'nav_kb' => 'زانین',
     'nav_portal' => 'پۆرتاڵی کڕیار',
     'nav_search' => 'گەڕان',

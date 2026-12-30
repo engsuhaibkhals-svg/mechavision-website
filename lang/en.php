@@ -45,6 +45,7 @@ return [
     'nav_courses' => 'Courses',
     'nav_resources' => 'Resources',
     'nav_pricing' => 'Pricing',
+    'nav_modules' => 'Platform',
     'nav_kb' => 'Knowledge',
     'nav_portal' => 'Client portal',
     'nav_search' => 'Search',

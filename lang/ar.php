@@ -45,6 +45,7 @@ return [
     'nav_courses' => 'الدورات',
     'nav_resources' => 'المصادر',
     'nav_pricing' => 'الأسعار',
+    'nav_modules' => 'المنصة',
     'nav_kb' => 'المعرفة',
     'nav_portal' => 'بوابة العميل',
     'nav_search' => 'بحث',
