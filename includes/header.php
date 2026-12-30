@@ -18,7 +18,7 @@ $nav=[
  ['index.php?lang='.$lang.'#projects',$t['nav_projects']],['pricing.php?lang='.$lang,$t['nav_pricing']],
  ['blog.php?lang='.$lang,$t['nav_blog']],['events.php?lang='.$lang,$t['nav_events']],
  ['courses.php?lang='.$lang,$t['nav_courses']],['careers.php?lang='.$lang,$t['nav_careers']],
- ['kb.php?lang='.$lang,$t['nav_kb']],['index.php?lang='.$lang.'#contact',$t['nav_contact']],
+ ['kb.php?lang='.$lang,$t['nav_kb']],['modules/index.php?lang='.$lang,$t['nav_modules'] ?? '◉ Platform'],['index.php?lang='.$lang.'#contact',$t['nav_contact']],
 ];
 ?>
 <!DOCTYPE html>
