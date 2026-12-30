@@ -1,0 +1,12 @@
+# Mechavision (Apache/XAMPP)
+Options -Indexes
+ErrorDocument 404 /mechavision/404.php
+# If the site is at domain root instead of /mechavision, change the line above to: ErrorDocument 404 /404.php
+<FilesMatch "^(config\.php|database\.sql|upgrade\.sql)$">
+  Require all denied
+</FilesMatch>
+# Send unknown paths to index.php so the Redirect Manager can handle old URLs
+RewriteEngine On
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^ index.php [L]

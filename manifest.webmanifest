@@ -1,0 +1,9 @@
+{
+  "name": "Mechavision — We build machines that see",
+  "short_name": "Mechavision",
+  "start_url": "index.php",
+  "display": "standalone",
+  "background_color": "#050506",
+  "theme_color": "#e8102e",
+  "icons": [{"src": "assets/img/logo.webp", "sizes": "512x512", "type": "image/webp"}]
+}
