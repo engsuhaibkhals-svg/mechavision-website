@@ -15,7 +15,7 @@ function admin_header(string $title): void
 {
     $unread = table_exists('messages') ? (int)db()->query('SELECT COUNT(*) FROM messages WHERE is_read=0 AND deleted_at IS NULL')->fetchColumn() : 0;
     $nav = [
-        ['index.php','داشبۆرد'],['site-editor.php','🎨 دەستکاری سایت'],['projects.php','پڕۆژەکان'],['services.php','خزمەتگوزاری'],
+        ['index.php','داشبۆرد'],['modules.php','◉ مۆدیولەکان'],['site-editor.php','🎨 دەستکاری سایت'],['projects.php','پڕۆژەکان'],['services.php','خزمەتگوزاری'],
         ['team.php','تیمەکە'],['posts.php','بلۆگ'],['testimonials.php','هەڵسەنگاندن'],['partners.php','هاوبەشەکان'],
         ['gallery.php','گەلەری'],['pricing.php','پلانی نرخ'],['coupons.php','کوپۆنەکان'],
         ['messages.php','داواکارییەکان'],['bookings.php','حیجزەکان'],['invoices.php','پسوڵە و نرخنامە'],
